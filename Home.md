@@ -217,7 +217,7 @@ Currently, the below filters are available:
 
   * email (ie: name@domain.com) 
 
-*Since v.1.1*
+*Since v1.1*
 
   * url (ie: http://google.com)
   * number (ie: 0123456789)
@@ -231,16 +231,23 @@ Currently, the below filters are available:
   * zipcode_br (ie: 12345-678 or 12.345-678)
   * zipcode_jp (ie: 123-4567)
 
-*Since v.1.2*
+*Since v1.2*
 
   * valid_ip (ie: from 0.0.0.0 to 255.255.255.255)
-  * min_length: ( notation: min_length:*value* )
-  * max_length: ( notation: max_length:*value* )
-  * matches: (notation: matches:*field_id* )
-  * greater_than: (notation: greater_than:*value* )
-  * less_than: (notation: less_than:*value* )
+  * min_length ( notation: min_length:*value* )
+  * max_length ( notation: max_length:*value* )
+  * matches (notation: matches:*field_id* )
+  * greater_than (notation: greater_than:*value* )
+  * less_than (notation: less_than:*value* )
 
-**_In case you have a filter (written with regular expressions) and if you wanna help me to improve this plugin, please, send me your filter (via email), that (as soon as possible) I'll release a new version of this plugin (with your filter and credits)!** ;)
+*Since v2.1.7*
+
+_Eduardo Barros_ has requested these filters by email. Thanks for your cooperation. :)
+
+  * cpf (notation: cpf:*field_id*)
+  * cnpj (notation: cnpj:*field_id*)
+
+**Want to see your regular expression filter here? Send me a pull request!** ;)
 
 ## 5. Available events
 
