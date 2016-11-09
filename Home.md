@@ -215,37 +215,28 @@ Most of all filters are in regular expression validation. Since v.1.2, we've als
 
 Currently, the below filters are available:
 
-  * email (ie: name@domain.com) 
-
-*Since v1.1*
-
-  * url (ie: http://google.com)
-  * number (ie: 0123456789)
-  * decimal (ie: 1,234.56 or 1.234,56)
-  * date_br (ie: 25/01/2012)
-  * date (ie: 2012-01-25)
-  * time (ie: 22:45)
-  * phone_br (ie: (12) 3456-7890 or (12) 93456-7890) *updated (v1.3.6) to support the 9th digit of brazilians mobile phone numbers.*
-  * phone_jp (ie: (0123) 45-6789 or (123) 4567-8901)
-  * zipcode_us (ie: A1B2C3)
-  * zipcode_br (ie: 12345-678 or 12.345-678)
-  * zipcode_jp (ie: 123-4567)
-
-*Since v1.2*
-
-  * valid_ip (ie: from 0.0.0.0 to 255.255.255.255)
-  * min_length ( notation: min_length:*value* )
-  * max_length ( notation: max_length:*value* )
-  * matches (notation: matches:*field_id* )
-  * greater_than (notation: greater_than:*value* )
-  * less_than (notation: less_than:*value* )
-
-*Since v2.1.7*
-
-_Eduardo Barros_ has requested these filters by email. Thanks for your cooperation. :)
-
-  * cpf (notation: cpf:*field_id*)
-  * cnpj (notation: cnpj:*field_id*)
+| Since | Filter | Example/Notation | Remark
+| ----- | ------ | ---------------- | ------
+| | email | name@domain.com | 
+| v1.1  | url | http://google.com |
+| | number | 0123456789 | 
+| | decimal | 1,234.56 or 1.234,56 | 
+| | date_br | 25/01/2012 | 
+| | date | 2012-01-25 | 
+| | time | 22:45 | 
+| | phone_br | (12) 3456-7890 or (12) 93456-7890 | Updated (v1.3.6) to support the 9th digit of brazilians mobile phone numbers
+| | phone_jp | (0123) 45-6789 or (123) 4567-8901 | 
+| | zipcode_us | A1B2C3 | 
+| | zipcode_br | 12345-678 or 12.345-678 | 
+| | zipcode_jp | 123-4567 | 
+| v1.2 | valid_ip | from 0.0.0.0 to 255.255.255.255 | 
+| | min_length | min_length:*value* |
+| | max_length | max_length:*value* |
+| | matches | matches:*field_id* |
+| | greater_than | greater_than:*value* |
+| | less_than | less_than:*value* |
+| v2.1.7 | cpf | cpf:*field_id* | Thanks to _Eduardo Barros_ who has requested this
+| v2.1.7 | cnpj | cnpj:*field_id* |
 
 **Want to see your regular expression filter here? Send me a pull request!** ;)
 
